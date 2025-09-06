@@ -1,4 +1,4 @@
-## Version 7.0
+## Version 7
 *Released on 09/05/2025*
 
 - Minor improvements to increment code logic (but does not affect buttons)
